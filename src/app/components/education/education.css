@@ -1,0 +1,101 @@
+.education-section {
+  display: block !important;
+  min-height: 400px;
+  border: 3px solid red;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.section-subtitle {
+  color: #0d6efd;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  color: #14213d;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.section-heading h2 span {
+  color: #0d6efd;
+}
+
+.section-description {
+  color: #667085;
+}
+
+.education-card {
+  height: 100%;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e8eef8;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(13, 110, 253, 0.10);
+}
+
+.education-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf2ff;
+  color: #0d6efd;
+  border-radius: 12px;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.education-year {
+  color: #0d6efd;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.education-card h3 {
+  color: #14213d;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 12px 0;
+}
+
+.education-card h5 {
+  color: #667085;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.education-card p {
+  color: #344054;
+  font-weight: 600;
+}
+
+.education-status {
+  display: inline-block;
+  padding: 6px 14px;
+  background: #eaf2ff;
+  color: #0d6efd;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .education-section {
+    padding: 60px 0;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+}

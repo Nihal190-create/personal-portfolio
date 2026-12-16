@@ -1,0 +1,68 @@
+
+/* Project Image Box */
+.project-image {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  background: #f1f4f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #e8eef8;
+}
+
+/* Project Image */
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* Hover Effect */
+.project-card:hover .project-image img {
+  transform: scale(1.04);
+}
+
+/* Project Card */
+.project-card {
+  height: 100%;
+  background: #ffffff;
+  border: 1px solid #e8eef8;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(13, 110, 253, 0.12);
+}
+
+/* Project Content */
+.project-content {
+  padding: 25px;
+  flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .project-image {
+    height: 220px;
+  }
+
+  .project-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-image {
+    height: 200px;
+  }
+}

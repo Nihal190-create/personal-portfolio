@@ -1,0 +1,77 @@
+
+.hero-section {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 0 60px;
+  background-color: #ffffff;
+}
+
+.hero-content {
+  padding: 30px;
+}
+
+.welcome-text {
+  color: #0d6efd;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  font-weight: 800;
+  color: #14213d;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 span {
+  color: #0d6efd;
+}
+
+.hero-content h2 {
+  font-size: 27px;
+  color: #344054;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #667085;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 520px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.hero-buttons .btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.profile-image img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(13, 110, 253, 0.15);
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .profile-image {
+    margin-top: 40px;
+  }
+
+  .profile-image img {
+    width: 280px;
+    height: 320px;
+  }
+}

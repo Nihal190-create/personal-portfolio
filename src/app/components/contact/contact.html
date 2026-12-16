@@ -1,0 +1,126 @@
+
+<section id="contact" class="contact-section">
+  <div class="container">
+
+    <div class="section-heading text-center">
+      <p class="section-subtitle">GET IN TOUCH</p>
+      <h2>Contact <span>Me</span></h2>
+      <p class="section-description">
+        Have a project or opportunity? Let's connect.
+      </p>
+    </div>
+
+    <div class="row g-5 mt-4">
+
+      <div class="col-lg-5">
+        <h3 class="contact-title">Let's Talk</h3>
+
+        <p class="contact-description">
+          Feel free to contact me for web development projects,
+          collaborations or professional opportunities.
+        </p>
+
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="bi bi-envelope"></i>
+            <div>
+              <h5>Email</h5>
+              <p>Nihalsingh2490@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <h5>Location</h5>
+              <p>Pune, India</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="bi bi-telephone"></i>
+            <div>
+              <h5>Phone</h5>
+              <p>+91 8866742897</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="contact-form">
+
+          <h3>Send Me a Message</h3>
+
+          <form #contactForm="ngForm" (ngSubmit)="sendMessage()">
+
+            <div class="mb-3">
+              <label class="form-label">Your Name</label>
+              <input
+                type="text"
+                class="form-control"
+                name="name"
+                [(ngModel)]="contactData.name"
+                placeholder="Enter your name"
+                required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Your Email</label>
+              <input
+                type="email"
+                class="form-control"
+                name="email"
+                [(ngModel)]="contactData.email"
+                placeholder="Enter your email"
+                required
+                email>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Subject</label>
+              <input
+                type="text"
+                class="form-control"
+                name="subject"
+                [(ngModel)]="contactData.subject"
+                placeholder="Enter subject"
+                required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea
+                class="form-control"
+                name="message"
+                rows="5"
+                [(ngModel)]="contactData.message"
+                placeholder="Write your message"
+                required></textarea>
+            </div>
+
+            <p class="text-success" *ngIf="successMessage">
+              {{ successMessage }}
+            </p>
+
+            <p class="text-danger" *ngIf="errorMessage">
+              {{ errorMessage }}
+            </p>
+
+            <button
+              type="submit"
+              class="btn btn-primary rounded-pill px-4"
+              [disabled]="contactForm.invalid || isLoading">
+
+              {{ isLoading ? 'Sending...' : 'Send Message' }}
+              <i class="bi bi-send ms-2"></i>
+
+            </button>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
