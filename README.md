@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.1.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# personal-portfolio
+My personal portfolio showcasing my technical skills, projects, achievements, and journey as an aspiring software developer.
+>>>>>>> b81856e7f643d1ca34e314e59a7e248734e2d0b9
